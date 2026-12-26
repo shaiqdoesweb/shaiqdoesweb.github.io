@@ -1,0 +1,11 @@
+{
+  "HK-EDB4-2956": {
+    "shop": "Shaiq Main PC",
+    "status": "active"
+  },
+  "HK-619F-BD47": {
+    "shop": "Test Laptop 2",
+    "status": "blocked",
+    "reason": "Monthly subscription payment pending. Please contact 03368458145 or shaiqdoesweb.com to reactivate."
+  }
+}
